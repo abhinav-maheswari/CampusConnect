@@ -32,4 +32,4 @@ This repository includes `render.yaml`. In Render, create a Blueprint from the r
 - `SUPABASE_URL`
 - `SUPABASE_PUBLISHABLE_KEY`
 
-Render installs `requirements.txt` and starts the service with Gunicorn using `Backend/app.py`.
+Render uses `Backend` as the service root, installs `Backend/requirements.txt`, and starts the service with Gunicorn using `Backend/app.py`.
