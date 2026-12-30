@@ -16,6 +16,14 @@ __pycache__/
 build/
 dist/
 
+# Frontend dependencies and builds
+node_modules/
+*/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
 # Local Python virtual environments
 .venv/
 venv/
